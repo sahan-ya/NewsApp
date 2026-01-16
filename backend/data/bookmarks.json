@@ -1,0 +1,73 @@
+[
+  {
+    "source": {
+      "id": "abc-news",
+      "name": "ABC News"
+    },
+    "author": "BRUCE SHIPKOWSKI Associated Press",
+    "title": "Rescuers use drone technology to find dog that escaped along New Jersey Turnpike",
+    "description": "A dog traveling from a South Carolina shelter to a planned new home in Maine escaped during a bathroom break along the New Jersey Turnpike",
+    "url": "https://abcnews.go.com/US/wireStory/rescuers-drone-technology-find-dog-escaped-new-jersey-128994563",
+    "urlToImage": "https://i.abcnewsfe.com/a/17ee5576-5a68-4472-9bf4-d2c03b9cd0b1/wirestory_40d062442d718a2c3f9006784d6fb64c_16x9.jpg?w=1600",
+    "publishedAt": "2026-01-07T21:33:26Z",
+    "content": "Associated Press -- A dog escaped from a rest stop along the New Jersey Turnpike and wandered for about 25 miles (40 kilometers) before she was found safe the next day with help from a drone.\r\nAbbie,… [+1462 chars]",
+    "category": "technology",
+    "bookmarkedAt": "2026-01-08T21:33:50.171Z"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "The Boston Globe"
+    },
+    "author": null,
+    "title": "Mass. reports 3 children have suffered flu-related deaths this season - The Boston Globe",
+    "description": "The deaths underscore the severity of an influenza outbreak that continues to surge across the state and nation.",
+    "url": "https://www.bostonglobe.com/2026/01/05/metro/massachusetts-pediatric-death-influenza/",
+    "urlToImage": "https://bostonglobe-prod.cdn.arcpublishing.com/resizer/v2/H74EJRRZBJHU3JRWGQPEEWXNT4.jpg?auth=16a7039a7b545f1288b86eb3535cf3a881cf3434c38c72ae65591d46d08f7e77&width=1440",
+    "publishedAt": "2026-01-05T19:07:30Z",
+    "content": "In total, 29 adults have died from the flu this season, according to state health officials.\r\nThe childrens deaths comes as seasonal influenza activity remains high statewide, with DPH reporting elev… [+3844 chars]",
+    "bookmarkedAt": "2026-01-06T22:48:22.402Z"
+  },
+  {
+    "source": {
+      "id": "cnn",
+      "name": "CNN"
+    },
+    "author": "Brian Stelter",
+    "title": "The Oscars will abandon broadcast TV for YouTube starting in 2029 | CNN Business",
+    "description": "The Oscars telecast will move from broadcasting to streaming in 2029, switching from ABC to YouTube — a watershed moment for the entertainment business.",
+    "url": "https://www.cnn.com/2025/12/17/media/oscars-youtube-academy-awards-abc",
+    "urlToImage": "https://media.cnn.com/api/v1/images/stellar/prod/2016-02-27t120000z-1047523370-gf10000325443-rtrmadp-3-awards-oscars.JPG?c=16x9&q=w_800,c_fill",
+    "publishedAt": "2025-12-17T18:06:31Z",
+    "content": "The Oscars telecast will move from broadcasting to streaming in 2029, switching from ABC to YouTube a watershed moment for the entertainment business.\r\nThe Academy of Motion Picture Arts and Sciences… [+2215 chars]",
+    "bookmarkedAt": "2026-01-06T22:47:13.331Z"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "BBC News"
+    },
+    "author": null,
+    "title": "Disney to pay $10m over alleged children's privacy law violations",
+    "description": "Regulators accused Disney of failing to properly label kids' videos uploaded to YouYube, allowing for data collection and targeted advertising.",
+    "url": "https://www.bbc.com/news/articles/crrnl94lq5vo",
+    "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/5112/live/6245b630-e5c1-11f0-b886-23af5d5824af.jpg",
+    "publishedAt": "2025-12-30T21:15:50Z",
+    "content": "Danielle KayeBusiness reporter\r\nThe water tower at The Walt Disney Company headquarters in Burbank, California, features the character Mickey Mouse.\r\nThe Walt Disney Company will pay $10m (£7.4m) to … [+2868 chars]",
+    "bookmarkedAt": "2026-01-06T22:40:22.961Z"
+  },
+  {
+    "source": {
+      "id": null,
+      "name": "BBC News"
+    },
+    "author": "Jugal Purohit - BBC Hindi",
+    "title": "India wants more passenger jets. Can it also build them?",
+    "description": "India’s aviation boom, delivery delays and a Russia tie-up revive the long-running question of building planes at home.",
+    "url": "https://www.bbc.com/news/articles/cpq4x0rw4vyo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bnews%5D-%5Bbizdev%5D-%5Bisapi%5D",
+    "urlToImage": "https://s.yimg.com/ny/api/res/1.2/U43iwNSwBa7_EGT8rcmLzQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU7Y2Y9d2VicA--/https://media.zenfs.com/en/bbc_us_articles_995/34235e1093cb90e5e60fa7470631034b",
+    "publishedAt": "2026-01-04T23:48:30Z",
+    "content": "India is one of the world's fastest-growing aviation markets.\r\nIndiGo and Air India, which together hold over 90% of the market, have ordered nearly 1,500 planes over the next decade, highlighting so… [+4779 chars]",
+    "bookmarkedAt": "2026-01-06T22:39:34.195Z"
+  }
+]
